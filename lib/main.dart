@@ -1,3 +1,5 @@
+import 'package:cure_app/core/routing/app_router.dart';
+import 'package:cure_app/core/routing/app_routes.dart';
 import 'package:cure_app/features/Splash/presentation/views/splash_view.dart';
 import 'package:flutter/material.dart';
 
@@ -10,7 +12,9 @@ class MyApp extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return const MaterialApp(
+    return MaterialApp(
+      initialRoute: AppRoutes.splash,
+      onGenerateRoute: AppRouter.onGenerateRoute,
       debugShowCheckedModeBanner: false,
       home: SplashView(),
     );
