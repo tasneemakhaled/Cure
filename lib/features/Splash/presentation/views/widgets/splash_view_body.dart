@@ -1,5 +1,5 @@
 import 'package:cure_app/core/theme/colors.dart';
-import 'package:cure_app/core/utils/constants/app_images.dart';
+import 'package:cure_app/core/constants/app_images.dart';
 import 'package:flutter/material.dart';
 
 class SplashViewBody extends StatelessWidget {
