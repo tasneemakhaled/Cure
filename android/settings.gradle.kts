@@ -11,6 +11,9 @@ pluginManagement {
     includeBuild("$flutterSdkPath/packages/flutter_tools/gradle")
 
     repositories {
+        // Mirror first: dl.google.com downloads at ~10 KB/s on this network, the mirror at ~1.2 MB/s.
+        // Remove this line to go back to downloading straight from Google.
+        maven { url = uri("https://maven.aliyun.com/repository/google") }
         google()
         mavenCentral()
         gradlePluginPortal()

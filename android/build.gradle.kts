@@ -1,5 +1,7 @@
 allprojects {
     repositories {
+        // Same mirror as settings.gradle.kts (faster than dl.google.com on this network).
+        maven { url = uri("https://maven.aliyun.com/repository/google") }
         google()
         mavenCentral()
     }

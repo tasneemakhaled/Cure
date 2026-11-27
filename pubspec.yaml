@@ -57,7 +57,14 @@ flutter:
   uses-material-design: true
 
   assets:
-    - assets/images/
+    - assets/images/assets&onboarding pics
+    - assets/images/avatars
+    - assets/images/banner
+    - assets/images/clinics
+    - assets/images/doctors
+    - assets/images/emoji
+    - assets/images/illustrations
+    - assets/images/logo
 
   # To add assets to your application, add an assets section, like this:
   # assets:
