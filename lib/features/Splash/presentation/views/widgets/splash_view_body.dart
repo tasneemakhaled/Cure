@@ -12,13 +12,12 @@ class SplashViewBody extends StatelessWidget {
       height: double.infinity,
       color: AppColors.primary,
       child: Column(
-        mainAxisAlignment: MainAxisAlignment.center,
         children: [
-          Spacer(),
+          const Spacer(),
           Image.asset(Assets.assetsImagesLogoLogoWhite, height: 60, width: 60),
-          Spacer(),
+          const Spacer(),
           Image.asset(Assets.assetsImagesAssetsonboardingpicsTrailingSplash),
-          SizedBox(height: 15),
+          const SizedBox(height: 15),
         ],
       ),
     );
