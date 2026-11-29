@@ -1,3 +1,4 @@
+import 'package:cure_app/core/constants/app_images.dart';
 import 'package:flutter/material.dart';
 
 class OnboardingViewBody extends StatelessWidget {
@@ -5,6 +6,13 @@ class OnboardingViewBody extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return const Placeholder();
+    return Padding(
+      padding: const EdgeInsets.symmetric(horizontal: 24.0),
+      child: Column(
+        children: [
+          Image.asset(Assets.assetsImagesAssetsonboardingpicsOnboarding1),
+        ],
+      ),
+    );
   }
 }

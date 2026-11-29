@@ -1,157 +1,148 @@
 import 'package:flutter/material.dart';
 
-import 'colors.dart';
-
-/// Text styles for Cure, named `<weight><size>` — e.g. [medium16], [bold24].
+/// Cure text styles, generated from the Figma design tokens
+/// (design/design-tokens.tokens.json, exported 29 Nov 2026).
 ///
-/// The sizes below are the ones actually measured in the Figma PDF export,
-/// with how many text runs use each:
+/// Name = font + Weight + size, read straight from Figma's Typography panel:
+///   Font Montserrat, Weight 500 (Medium), Size 16  →  AppStyles.montserratMedium16
+///   Font Georgia,    Weight 400 (Regular), Size 24 →  AppStyles.georgiaRegular24
 ///
-///   16pt x400   14pt x269   12pt x168   22pt x52
-///   24pt x48    20pt x31    32pt x14    10pt x24
+/// Figma style names → size:
+///   heading 1      = 40
+///   heading 2      = 32
+///   heading 3      = 24
+///   subheading     = 20
+///   button         = 16
+///   caption        = 14
+///   small caption  = 12
 ///
-/// So 16 is the workhorse (card titles, field text, buttons), 14 is supporting
-/// copy, 12 is captions/labels, and 20–32 are screen and dialog headings.
-///
-/// Every style defaults to [AppColors.textPrimary]; override per use with
-/// `AppStyles.medium16.copyWith(color: AppColors.white)`.
+/// Only family + weight + size (no height, no color). Add color where you use it:
+/// `AppStyles.montserratMedium16.copyWith(color: AppColors.textNeutralDarker)`.
 abstract final class AppStyles {
   AppStyles._();
 
-  /// Set this once when the font is added to `pubspec.yaml`.
-  /// `null` means "use the platform default", which is why the app currently
-  /// renders in Roboto/SF rather than the design's font.
-  static const String? fontFamily = null;
+  /// Body font (Figma "family body").
+  static const String montserrat = 'Montserrat';
 
-  static const FontWeight _regular = FontWeight.w400;
-  static const FontWeight _medium = FontWeight.w500;
-  static const FontWeight _semiBold = FontWeight.w600;
-  static const FontWeight _bold = FontWeight.w700;
+  /// Title font (Figma "family title" = Georgia). Georgia's license doesn't allow
+  /// bundling it in an app, so we ship Gelasio: a free font made to match Georgia.
+  static const String georgia = 'Gelasio';
 
-  static const TextStyle _base = TextStyle(
-    fontFamily: fontFamily,
-    color: AppColors.textPrimary,
-    height: 1.4,
-  );
+  // georgia  (Georgia Regular 400)
+  static const TextStyle georgiaRegular40 = TextStyle(
+    fontFamily: georgia,
+    fontSize: 40,
+    fontWeight: FontWeight.w400,
+  ); // heading 1
+  static const TextStyle georgiaRegular32 = TextStyle(
+    fontFamily: georgia,
+    fontSize: 32,
+    fontWeight: FontWeight.w400,
+  ); // heading 2
+  static const TextStyle georgiaRegular24 = TextStyle(
+    fontFamily: georgia,
+    fontSize: 24,
+    fontWeight: FontWeight.w400,
+  ); // heading 3
+  static const TextStyle georgiaRegular20 = TextStyle(
+    fontFamily: georgia,
+    fontSize: 20,
+    fontWeight: FontWeight.w400,
+  ); // subheading
+  static const TextStyle georgiaRegular16 = TextStyle(
+    fontFamily: georgia,
+    fontSize: 16,
+    fontWeight: FontWeight.w400,
+  ); // button
+  static const TextStyle georgiaRegular14 = TextStyle(
+    fontFamily: georgia,
+    fontSize: 14,
+    fontWeight: FontWeight.w400,
+  ); // caption
+  static const TextStyle georgiaRegular12 = TextStyle(
+    fontFamily: georgia,
+    fontSize: 12,
+    fontWeight: FontWeight.w400,
+  ); // smal caption
 
-  // ------------------------------------------------------------------- 10
-  static const TextStyle regular10 = TextStyle(
-      fontFamily: fontFamily, color: AppColors.textPrimary, height: 1.4,
-      fontSize: 10, fontWeight: _regular);
-  static const TextStyle medium10 = TextStyle(
-      fontFamily: fontFamily, color: AppColors.textPrimary, height: 1.4,
-      fontSize: 10, fontWeight: _medium);
-  static const TextStyle semiBold10 = TextStyle(
-      fontFamily: fontFamily, color: AppColors.textPrimary, height: 1.4,
-      fontSize: 10, fontWeight: _semiBold);
-  static const TextStyle bold10 = TextStyle(
-      fontFamily: fontFamily, color: AppColors.textPrimary, height: 1.4,
-      fontSize: 10, fontWeight: _bold);
+  // montserrat  (Montserrat Regular 400)
+  static const TextStyle montserratRegular40 = TextStyle(
+    fontFamily: montserrat,
+    fontSize: 40,
+    fontWeight: FontWeight.w400,
+  ); // heading 1
+  static const TextStyle montserratRegular32 = TextStyle(
+    fontFamily: montserrat,
+    fontSize: 32,
+    fontWeight: FontWeight.w400,
+  ); // heading 2
+  static const TextStyle montserratRegular24 = TextStyle(
+    fontFamily: montserrat,
+    fontSize: 24,
+    fontWeight: FontWeight.w400,
+  ); // heading 3
+  static const TextStyle montserratRegular20 = TextStyle(
+    fontFamily: montserrat,
+    fontSize: 20,
+    fontWeight: FontWeight.w400,
+  ); // subheading
+  static const TextStyle montserratRegular16 = TextStyle(
+    fontFamily: montserrat,
+    fontSize: 16,
+    fontWeight: FontWeight.w400,
+  ); // button
+  static const TextStyle montserratRegular14 = TextStyle(
+    fontFamily: montserrat,
+    fontSize: 14,
+    fontWeight: FontWeight.w400,
+  ); // caption
+  static const TextStyle montserratRegular12 = TextStyle(
+    fontFamily: montserrat,
+    fontSize: 12,
+    fontWeight: FontWeight.w400,
+  ); // small caption
 
-  // ------------------------------------------------------------------- 12
-  static const TextStyle regular12 = TextStyle(
-      fontFamily: fontFamily, color: AppColors.textPrimary, height: 1.4,
-      fontSize: 12, fontWeight: _regular);
-  static const TextStyle medium12 = TextStyle(
-      fontFamily: fontFamily, color: AppColors.textPrimary, height: 1.4,
-      fontSize: 12, fontWeight: _medium);
-  static const TextStyle semiBold12 = TextStyle(
-      fontFamily: fontFamily, color: AppColors.textPrimary, height: 1.4,
-      fontSize: 12, fontWeight: _semiBold);
-  static const TextStyle bold12 = TextStyle(
-      fontFamily: fontFamily, color: AppColors.textPrimary, height: 1.4,
-      fontSize: 12, fontWeight: _bold);
+  // montserrat ' medium'  (Montserrat Medium 500)
+  static const TextStyle montserratMedium40 = TextStyle(
+    fontFamily: montserrat,
+    fontSize: 40,
+    fontWeight: FontWeight.w500,
+  ); // heading 1
+  static const TextStyle montserratMedium32 = TextStyle(
+    fontFamily: montserrat,
+    fontSize: 32,
+    fontWeight: FontWeight.w500,
+  ); // heading 2
+  static const TextStyle montserratMedium24 = TextStyle(
+    fontFamily: montserrat,
+    fontSize: 24,
+    fontWeight: FontWeight.w500,
+  ); // heading 3
+  static const TextStyle montserratMedium20 = TextStyle(
+    fontFamily: montserrat,
+    fontSize: 20,
+    fontWeight: FontWeight.w500,
+  ); // subheading
+  static const TextStyle montserratMedium16 = TextStyle(
+    fontFamily: montserrat,
+    fontSize: 16,
+    fontWeight: FontWeight.w500,
+  ); // button
+  static const TextStyle montserratMedium14 = TextStyle(
+    fontFamily: montserrat,
+    fontSize: 14,
+    fontWeight: FontWeight.w500,
+  ); // caption
+  static const TextStyle montserratMedium12 = TextStyle(
+    fontFamily: montserrat,
+    fontSize: 12,
+    fontWeight: FontWeight.w500,
+  ); // small caption
 
-  // ------------------------------------------------------------------- 14
-  static const TextStyle regular14 = TextStyle(
-      fontFamily: fontFamily, color: AppColors.textPrimary, height: 1.4,
-      fontSize: 14, fontWeight: _regular);
-  static const TextStyle medium14 = TextStyle(
-      fontFamily: fontFamily, color: AppColors.textPrimary, height: 1.4,
-      fontSize: 14, fontWeight: _medium);
-  static const TextStyle semiBold14 = TextStyle(
-      fontFamily: fontFamily, color: AppColors.textPrimary, height: 1.4,
-      fontSize: 14, fontWeight: _semiBold);
-  static const TextStyle bold14 = TextStyle(
-      fontFamily: fontFamily, color: AppColors.textPrimary, height: 1.4,
-      fontSize: 14, fontWeight: _bold);
-
-  // ------------------------------------------------------------------- 16
-  static const TextStyle regular16 = TextStyle(
-      fontFamily: fontFamily, color: AppColors.textPrimary, height: 1.4,
-      fontSize: 16, fontWeight: _regular);
-  static const TextStyle medium16 = TextStyle(
-      fontFamily: fontFamily, color: AppColors.textPrimary, height: 1.4,
-      fontSize: 16, fontWeight: _medium);
-  static const TextStyle semiBold16 = TextStyle(
-      fontFamily: fontFamily, color: AppColors.textPrimary, height: 1.4,
-      fontSize: 16, fontWeight: _semiBold);
-  static const TextStyle bold16 = TextStyle(
-      fontFamily: fontFamily, color: AppColors.textPrimary, height: 1.4,
-      fontSize: 16, fontWeight: _bold);
-
-  // ------------------------------------------------------------------- 20
-  static const TextStyle regular20 = TextStyle(
-      fontFamily: fontFamily, color: AppColors.textPrimary, height: 1.3,
-      fontSize: 20, fontWeight: _regular);
-  static const TextStyle medium20 = TextStyle(
-      fontFamily: fontFamily, color: AppColors.textPrimary, height: 1.3,
-      fontSize: 20, fontWeight: _medium);
-  static const TextStyle semiBold20 = TextStyle(
-      fontFamily: fontFamily, color: AppColors.textPrimary, height: 1.3,
-      fontSize: 20, fontWeight: _semiBold);
-  static const TextStyle bold20 = TextStyle(
-      fontFamily: fontFamily, color: AppColors.textPrimary, height: 1.3,
-      fontSize: 20, fontWeight: _bold);
-
-  // ------------------------------------------------------------------- 22
-  static const TextStyle regular22 = TextStyle(
-      fontFamily: fontFamily, color: AppColors.textPrimary, height: 1.3,
-      fontSize: 22, fontWeight: _regular);
-  static const TextStyle medium22 = TextStyle(
-      fontFamily: fontFamily, color: AppColors.textPrimary, height: 1.3,
-      fontSize: 22, fontWeight: _medium);
-  static const TextStyle semiBold22 = TextStyle(
-      fontFamily: fontFamily, color: AppColors.textPrimary, height: 1.3,
-      fontSize: 22, fontWeight: _semiBold);
-  static const TextStyle bold22 = TextStyle(
-      fontFamily: fontFamily, color: AppColors.textPrimary, height: 1.3,
-      fontSize: 22, fontWeight: _bold);
-
-  // ------------------------------------------------------------------- 24
-  static const TextStyle regular24 = TextStyle(
-      fontFamily: fontFamily, color: AppColors.textPrimary, height: 1.3,
-      fontSize: 24, fontWeight: _regular);
-  static const TextStyle medium24 = TextStyle(
-      fontFamily: fontFamily, color: AppColors.textPrimary, height: 1.3,
-      fontSize: 24, fontWeight: _medium);
-  static const TextStyle semiBold24 = TextStyle(
-      fontFamily: fontFamily, color: AppColors.textPrimary, height: 1.3,
-      fontSize: 24, fontWeight: _semiBold);
-  static const TextStyle bold24 = TextStyle(
-      fontFamily: fontFamily, color: AppColors.textPrimary, height: 1.3,
-      fontSize: 24, fontWeight: _bold);
-
-  // ------------------------------------------------------------------- 32
-  static const TextStyle regular32 = TextStyle(
-      fontFamily: fontFamily, color: AppColors.textPrimary, height: 1.2,
-      fontSize: 32, fontWeight: _regular);
-  static const TextStyle medium32 = TextStyle(
-      fontFamily: fontFamily, color: AppColors.textPrimary, height: 1.2,
-      fontSize: 32, fontWeight: _medium);
-  static const TextStyle semiBold32 = TextStyle(
-      fontFamily: fontFamily, color: AppColors.textPrimary, height: 1.2,
-      fontSize: 32, fontWeight: _semiBold);
-  static const TextStyle bold32 = TextStyle(
-      fontFamily: fontFamily, color: AppColors.textPrimary, height: 1.2,
-      fontSize: 32, fontWeight: _bold);
-
-  /// Escape hatch for a size that isn't in the scale above.
+  /// For a size the design system doesn't have (e.g. the OTP keypad digits, 25).
   static TextStyle custom({
     required double size,
-    FontWeight weight = _regular,
-    Color color = AppColors.textPrimary,
-    double? height,
-  }) =>
-      _base.copyWith(fontSize: size, fontWeight: weight, color: color, height: height);
+    String family = montserrat,
+    FontWeight weight = FontWeight.w400,
+  }) => TextStyle(fontFamily: family, fontSize: size, fontWeight: weight);
 }

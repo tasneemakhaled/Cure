@@ -12,10 +12,11 @@ class SplashView extends StatefulWidget {
 class _SplashViewState extends State<SplashView> {
   @override
   void initState() {
+    super.initState();
     Future.delayed(Duration(seconds: 5), () {
+      if (!mounted) return;
       Navigator.of(context).pushReplacementNamed(AppRoutes.onboarding);
     });
-    super.initState();
   }
 
   @override

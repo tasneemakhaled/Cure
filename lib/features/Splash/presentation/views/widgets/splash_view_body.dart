@@ -10,7 +10,7 @@ class SplashViewBody extends StatelessWidget {
     return Container(
       width: double.infinity,
       height: double.infinity,
-      color: AppColors.primary,
+      color: AppColors.backgroundPrimaryDefault,
       child: Column(
         children: [
           const Spacer(),
