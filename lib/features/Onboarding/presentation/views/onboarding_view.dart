@@ -1,3 +1,4 @@
+import 'package:cure_app/core/constants/app_images.dart';
 import 'package:cure_app/core/theme/colors.dart';
 import 'package:cure_app/core/theme/styles.dart';
 import 'package:cure_app/features/Onboarding/presentation/views/widgets/onboarding_view_body.dart';
@@ -22,7 +23,12 @@ class OnboardingView extends StatelessWidget {
           ),
         ],
       ),
-      body: OnboardingViewBody(),
+      body: OnboardingViewBody(
+        image: Assets.assetsImagesAssetsonboardingpicsOnboarding1,
+        title: 'Book Your Appointment Easily',
+        subTitle:
+            'Choose your preferred doctor, pick a suitable time, and confirm your visit in just a few taps. No calls, no waiting—just simple and fast booking.',
+      ),
     );
   }
 }

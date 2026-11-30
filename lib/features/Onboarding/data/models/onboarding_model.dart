@@ -1,9 +1,9 @@
-class OnboaedingModel {
+class OnboardingModel {
   final String image;
   final String title;
   final String subTitle;
 
-  OnboaedingModel({
+  OnboardingModel({
     required this.image,
     required this.title,
     required this.subTitle,

@@ -1,4 +1,4 @@
-import 'package:cure_app/core/constants/app_images.dart';
+import 'package:cure_app/core/theme/styles.dart';
 import 'package:cure_app/core/utils/widgets/custom_button.dart';
 import 'package:flutter/material.dart';
 
@@ -17,9 +17,9 @@ class OnboardingViewBody extends StatelessWidget {
       child: Column(
         children: [
           Image.asset(image),
-          Text(title),
-          Text(subTitle),
-          CustomButton(),
+          Text(title, style: AppStyles.georgiaRegular20),
+          Text(subTitle, style: AppStyles.montserratMedium16),
+          CustomButton(onPressed: () {}, text: 'Next'),
         ],
       ),
     );
