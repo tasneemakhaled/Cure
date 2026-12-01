@@ -12,10 +12,10 @@ class Assets {
   static const String assetsImagesAssetsonboardingpicsOnboarding1 =
       "assets/images/assets&onboarding pics/onboarding1.png";
 
-  /// Assets for assetsImagesAssets&onboarding picsOnboarding2Dart
-  /// assets/images/assets&onboarding pics/onboarding2.dart.png
-  static const String assetsImagesAssetsonboardingpicsOnboarding2Dart =
-      "assets/images/assets&onboarding pics/onboarding2.dart.png";
+  /// Assets for assetsImagesAssets&onboarding picsOnboarding2
+  /// assets/images/assets&onboarding pics/onboarding2.png
+  static const String assetsImagesAssetsonboardingpicsOnboarding2 =
+      "assets/images/assets&onboarding pics/onboarding2.png";
 
   /// Assets for assetsImagesAssets&onboarding picsTrailingSplash
   /// assets/images/assets&onboarding pics/trailing_splash.png
@@ -177,20 +177,8 @@ class Assets {
   static const String assetsImagesIllustrationsEmptyPayment =
       "assets/images/illustrations/empty_payment.png";
 
-  /// Assets for assetsImagesIllustrationsOnboarding1
-  /// assets/images/illustrations/onboarding_1.png
-  static const String assetsImagesIllustrationsOnboarding1 =
-      "assets/images/illustrations/onboarding_1.png";
 
-  /// Assets for assetsImagesIllustrationsOnboarding2Pair
-  /// assets/images/illustrations/onboarding_2_pair.jpg
-  static const String assetsImagesIllustrationsOnboarding2Pair =
-      "assets/images/illustrations/onboarding_2_pair.jpg";
 
-  /// Assets for assetsImagesIllustrationsOnboarding2Team
-  /// assets/images/illustrations/onboarding_2_team.jpg
-  static const String assetsImagesIllustrationsOnboarding2Team =
-      "assets/images/illustrations/onboarding_2_team.jpg";
 
   /// Assets for assetsImagesLogoLogo
   /// assets/images/logo/logo.svg

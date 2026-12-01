@@ -17,17 +17,6 @@ abstract final class AppAssets {
   static const String logoSvg = '$_img/logo/logo.svg';
 
   // ----------------------------------------------------- illustrations
-  /// Onboarding 1 "Book Your Appointment Easily" - hand holding a phone
-  /// showing the Cure app on the brand-blue screen.  (577x433, transparent)
-  static const String onboarding1 = '$_img/illustrations/onboarding_1.png';
-
-  /// Onboarding 2 "Find Doctors Around You" - a man and a woman in white
-  /// coats. The screen is a collage: these photos as circular avatars over
-  /// [mapBackground].  (479x332)
-  static const String onboarding2Pair = '$_img/illustrations/onboarding_2_pair.jpg';
-
-  /// Onboarding 2 - team of five doctors, the second collage photo.  (480x320)
-  static const String onboarding2Team = '$_img/illustrations/onboarding_2_team.jpg';
   /// Sleeping bell with Zzz - empty notifications state  (512x512)
   static const String emptyNotifications = '$_img/illustrations/empty_notifications.png';
   /// Two credit cards - empty payment-method state  (512x512)

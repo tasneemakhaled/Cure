@@ -24,7 +24,7 @@ class _OnboardingViewState extends State<OnboardingView> {
           'Choose your preferred doctor, pick a suitable time, and confirm your visit in just a few taps. No calls, no waiting—just simple and fast booking.',
     ),
     OnboardingModel(
-      image: Assets.assetsImagesIllustrationsOnboarding2Pair,
+      image: Assets.assetsImagesAssetsonboardingpicsOnboarding2,
       title: 'Find Doctors Around You',
       subTitle:
           'Quickly discover trusted doctors near your area. Whether you need a general checkup or a specialist, we connect you with nearby clinics for fast and convenient care.',
