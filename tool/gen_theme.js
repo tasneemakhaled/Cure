@@ -80,9 +80,19 @@ const styles = `import 'package:flutter/material.dart';
 /// Cure text styles, generated from the Figma design tokens
 /// (design/design-tokens.tokens.json, exported 29 Nov 2026).
 ///
-/// Name = font + Weight + size, read straight from Figma's Typography panel:
-///   Font Montserrat, Weight 500 (Medium), Size 16  →  AppStyles.montserratMedium16
-///   Font Georgia,    Weight 400 (Regular), Size 24 →  AppStyles.georgiaRegular24
+/// WHAT ARE 400 AND 500? "Weight" = how THICK the letters are (0–900).
+///   400 = Regular (normal text)       → name has "Regular" → FontWeight.w400
+///   500 = Medium  (a bit thicker)     → name has "Medium"  → FontWeight.w500
+///   (for reference: 300 Light, 600 SemiBold, 700 Bold — Cure doesn't use them)
+///
+/// HOW TO PICK THE STYLE: click the text in Figma → Typography panel, read 3 things:
+///   Font (Georgia / Montserrat) + Weight (400 / 500) + Size (or the style name):
+///     Georgia/Heading 3, Weight 400, (size 24)  →  AppStyles.georgiaRegular24
+///     Montserrat Medium, Weight 500, Size 16    →  AppStyles.montserratMedium16
+///     Montserrat Regular, Weight 400, Size 14   →  AppStyles.montserratRegular14
+///   Then read Colors in the same panel, e.g. Text/Secondary/Defult
+///     →  .copyWith(color: AppColors.textSecondaryDefault)
+///   Horizontal align Center → textAlign: TextAlign.center on the Text widget.
 ///
 /// Figma style names → size:
 ${ROLE_SIZE.join('\n')}
