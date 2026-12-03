@@ -1,6 +1,6 @@
-import 'package:cure_app/core/constants/app_images.dart';
 import 'package:cure_app/core/theme/colors.dart';
 import 'package:cure_app/core/theme/styles.dart';
+import 'package:cure_app/core/utils/constants/app_images.dart';
 import 'package:cure_app/core/utils/widgets/custom_button.dart';
 import 'package:cure_app/features/Onboarding/data/models/onboarding_model.dart';
 import 'package:cure_app/features/Onboarding/presentation/views/widgets/onboarding_page_view_item.dart';
@@ -18,13 +18,13 @@ class _OnboardingViewState extends State<OnboardingView> {
   var currentIndex = 0;
   List<OnboardingModel> pages = [
     OnboardingModel(
-      image: Assets.assetsImagesAssetsonboardingpicsOnboarding1,
+      image: Assets.assetsImagesAssetsAndonboardingpicsOnboarding1,
       title: 'Book Your Appointment Easily',
       subTitle:
           'Choose your preferred doctor, pick a suitable time, and confirm your visit in just a few taps. No calls, no waiting—just simple and fast booking.',
     ),
     OnboardingModel(
-      image: Assets.assetsImagesAssetsonboardingpicsOnboarding2,
+      image: Assets.assetsImagesAssetsAndonboardingpicsOnboarding2,
       title: 'Find Doctors Around You',
       subTitle:
           'Quickly discover trusted doctors near your area. Whether you need a general checkup or a specialist, we connect you with nearby clinics for fast and convenient care.',
@@ -89,6 +89,7 @@ class _OnboardingViewState extends State<OnboardingView> {
             }),
           ),
           CustomButton(
+            backgroundColor: AppColors.backgroundPrimaryDefault,
             onPressed: () {
               pageController.nextPage(
                 duration: Duration(milliseconds: 300),

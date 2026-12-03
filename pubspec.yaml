@@ -57,7 +57,7 @@ flutter:
   uses-material-design: true
 
   assets:
-    - assets/images/assets&onboarding pics/
+    - assets/images/assetsAndonboardingpics/
     - assets/images/avatars/
     - assets/images/banner/
     - assets/images/clinics/
@@ -65,7 +65,7 @@ flutter:
     - assets/images/emoji/
     - assets/images/illustrations/
     - assets/images/logo/
-
+    - assets/images/icons/
   # Fonts from the Figma design system: Montserrat (body) + Gelasio (free twin of Georgia, the titles).
   fonts:
     - family: Montserrat
