@@ -26,7 +26,7 @@ class LoginViewBody extends StatelessWidget {
           backgroundColor: AppColors.backgroundNeutralLighter,
         ),
         Row(children: [Divider(), Text('Or'), Divider()]),
-        LoginGoogleButton(
+        GoogleButton(
           onPressed: () {},
           child: Row(
             children: [
